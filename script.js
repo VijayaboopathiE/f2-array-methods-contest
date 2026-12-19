@@ -15,8 +15,9 @@ let arr2 = [
 function PrintDeveloperbyMap() {
   //Write your code here , just console.log
   const arr1 = arr.map((emp) => {
-
+    if(emp.profession==="developer"){
     console.log(emp);
+    }
   });
 }
 
@@ -31,7 +32,7 @@ function PrintDeveloperbyForEach() {
 function addData() {
   //Write your code here, just console.log
 
-  arr.push({id:4,name:"susan",age:20,profession:"intern"});
+  arr.push({id:4,name:"susan",age:"20",profession:"intern"});
   console.log(arr);
 
 }
