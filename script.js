@@ -24,8 +24,9 @@ function PrintDeveloperbyMap() {
 function PrintDeveloperbyForEach() {
   //Write your code here , just console.log
   arr.forEach((emp) => {
+     if(emp.profession==="developer"){
     console.log(emp);
-
+    }
   });
 }
 
